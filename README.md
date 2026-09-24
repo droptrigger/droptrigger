@@ -5,7 +5,7 @@ vasily.Name = "Vasily Domakov";
 vasily.Country = "Russia";
 
 vasily.Links = {
-    Telegram = "@DropTrigger",
+    Telegram = "@vasil1x",
     Vk = "vasil1x",
     Mail = "vasya.domakov@mail.ru"
 };
